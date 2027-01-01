@@ -1,0 +1,5 @@
+Model: LogisticRegression
+Prediction: No
+Probability: 0.218
+Warning: income 35000 vs training max 19973 (out of range). Currency/unit unconfirmed, so treat as unreliable.
+Decision support only.
